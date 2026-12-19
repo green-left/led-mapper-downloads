@@ -4,8 +4,10 @@ LEDディスプレイのマッピング・テスト出力アプリです。こ�
 
 ## ダウンロード
 
-- [Mac版（Appleシリコン用 ZIP）](https://github.com/green-left/led-mapper-downloads/releases/download/v0.16.39/LED-MAPPER-0.16.39-macOS-arm64.zip)
-- [Windows版（x64 ポータブル EXE）](https://github.com/green-left/led-mapper-downloads/releases/download/v0.16.39/LED-MAPPER-0.16.39-Windows-x64.exe)
+[GitHub Releases](https://github.com/green-left/led-mapper-downloads/releases/latest) の「Assets」から、お使いのOSに合ったファイルを選びます。
+
+- Mac版（Appleシリコン用 ZIP）
+- Windows版（x64 ポータブル EXE）
 
 MacではZIPを展開してアプリを開きます。Mac版はAppleの公証を受けていません。Windowsでは書き込み可能なフォルダーにEXEを置いて起動します。初回起動時に発行元の警告が表示される場合があります。
 
